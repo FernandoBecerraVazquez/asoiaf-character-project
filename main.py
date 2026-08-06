@@ -1,24 +1,119 @@
 from character_class import Character
 from graph_class import Graph
+import sys
 
-if __name__ == "__main__":
-    red = Graph()
-    red.load_from_json("characters.json")
 
-    # 1. Obtener todas las Casas disponibles
-    all_houses = red.get_all_houses()
-    print("Houses on the graph:", ", ".join(all_houses))
+def print_menu():
+    print("\n" + "=" * 50)
+    print("    A SONG OF ICE AND FIRE - GRAPH EXPLORER    ")
+    print("=" * 50)
+    print("1. Search character by name")
+    print("2. Filter characters by house")
+    print("3. List all houses")
+    print("4. Find shortest path between two characters (BFS)")
+    print("5. Exit")
+    print("=" * 50)
 
-    # 2. Filtrar personajes por Casa
-    target_house = "Stark"
-    starks = red.get_characters_by_house(target_house)
-    print(f"\n--- Members of House {target_house} ({len(starks)}) ---")
-    for char in starks:
+def handle_search_by_name(graph:Graph):
+    query = input("\nEnter character name to search: ").strip()
+    results = graph.search_characters_by_name(query)
+
+    if not results:
+        print(f"No characters found matching '{query}'.")
+        return
+
+    print(f"\n--- Found {len(results)} character(s) matching '{query}' ---")
+    for char in results:
+        house_info = f" [{char.house}]" if char.house else "No House"
+        print(f" - {char.name} {house_info} (ID: {char.id})")
+
+def handle_filter_by_house(graph:Graph):
+    house_query = input("\nEnter house name (e.g. Stark, Lannister): ").strip()
+    results = graph.get_characters_by_house(house_query)
+
+    if not results:
+        print(f"No characters found for house '{house_query}'.")
+        return
+
+    print(f"\n--- Members of House '{house_query}' ({len(results)}) ---")
+    for char in results:
         print(f" - {char.name} (ID: {char.id})")
 
-    # 3. Buscar personajes por coincidencia en el nombre
-    search_term = "tyr"
-    results = red.search_characters_by_name(search_term)
-    print(f"\n--- Search results for '{search_term}' ({len(results)}) ---")
-    for char in results:
-        print(f" - {char.name} ({char.house}) [ID: {char.id}]")
+def handle_list_houses(graph:Graph):
+    houses = graph.get_all_houses()
+    if not houses:
+        print("No houses found in the graph.")
+        return
+
+    print(f"\n--- Total Houses Registered ({len(houses)}) ---")
+    for house in houses:
+        print(f" - {house}")
+
+def handle_shortest_path(graph:Graph):
+    print("\n--- Find Shortest Path Between Two Characters ---")
+    print("Please use character IDs for search (e.g., 'jon_snow', 'tyrion_lannister').")
+
+    start_id = input("Enter the ID of the starting character: ").strip().lower()
+    target_id = input("Enter the ID of the target character: ").strip().lower()
+
+    char_start = graph.get_character(start_id)
+    char_target = graph.get_character(target_id)
+
+    if not char_start:
+        print(f"Character with ID '{start_id}' not found.")
+        return
+    if not char_target:
+        print(f"Character with ID '{target_id}' not found.")
+        return
+
+    path = graph.find_shortest_path_undirected(start_id, target_id)
+
+    if path is None:
+        print(f"No path found between '{char_start.name}' and '{char_target.name}'.")
+    elif len(path) == 0:
+        print(f"\nBoth IDs belong to the same character: {char_start.name}.")
+    else:
+        print(f"\n--- Shortest Path: {char_start.name} -> {char_target.name} ({len(path)} steps) ---")
+        for step_idx, (origin_id, rel_type, dest_id, is_inverse) in enumerate(path, 1):
+            char_from = graph.get_character(origin_id)
+            char_to = graph.get_character(dest_id)
+
+            name_from = char_from.name if char_from else origin_id
+            name_to = char_to.name if char_to else dest_id
+
+            if is_inverse:
+                print(f"Step {step_idx}: {name_from} <--[{rel_type}]-- {name_to}")
+            else:
+                print(f"Step {step_idx}: {name_from} --[{rel_type}]--> {name_to}")
+
+
+def main():
+    red = Graph()
+    
+    try:
+        red.load_from_json("characters.json")
+        print(f"Loaded {len(red)} characters successfully.")
+    except FileNotFoundError:
+        print("Error: 'characters.json' file not found. Please ensure the file exists in the current directory.")
+        sys.exit(1)
+
+    while True:
+        print_menu()
+        choice = input("Select an option (1-5): ").strip()
+
+        if choice == '1':
+            handle_search_by_name(red)
+        elif choice == '2':
+            handle_filter_by_house(red)
+        elif choice == '3':
+            handle_list_houses(red)
+        elif choice == '4':
+            handle_shortest_path(red)
+        elif choice == '5':
+            print("\nValar Morghulis. Exiting application...")
+            break
+        else:
+            print("Invalid option. Please select a number between 1 and 5.")
+
+if __name__ == "__main__":
+    main()
