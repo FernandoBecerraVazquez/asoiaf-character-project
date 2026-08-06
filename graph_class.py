@@ -74,34 +74,27 @@ class Graph:
     def __len__(self):
         return len(self.nodes)
 
-    def find_shortest_path(self, start_id: str, target_id: str):
-        if start_id not in self.nodes or target_id not in self.nodes:
-            return None
+    def get_characters_by_house(self, house_name: str):
+        house_clean = house_name.strip().lower()
+        matching_characters = [
+            char for char in self.nodes.values()
+            if char.house and house_clean in char.house.strip().lower()
+        ]
 
-        if start_id == target_id:
+        return matching_characters if matching_characters else None
+
+    def search_characters_by_name(self, query: str):
+        query_clean = query.strip().lower()
+        if not query_clean:
             return []
 
-        visited = {start_id}
+        matching_characters = [
+            char for char in self.nodes.values()
+            if query_clean in char.name.strip().lower()
+        ]
+        return matching_characters if matching_characters else None
 
-        queue = deque([(start_id, [])])
+    def get_all_houses(self):
+        houses = {char.house for char in self.nodes.values() if char.house is not None}
 
-        while queue:
-            current_id, path = queue.popleft()
-
-            if current_id == target_id:
-                return path
-
-            current_char = self.nodes.get(current_id)
-            if not current_char:
-                continue
-
-            for rel in current_char.relations:
-                neighbor_id = rel['destine']
-                relation_type = rel['type']
-
-                if neighbor_id not in visited:
-                    visited.add(neighbor_id)
-                    new_step = (neighbor_id, relation_type, neighbor_id)
-                    queue.append((neighbor_id, path + [new_step]))
-
-        return None
+        return sorted(list(houses))
