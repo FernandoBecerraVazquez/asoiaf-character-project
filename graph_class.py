@@ -23,7 +23,8 @@ class Graph:
                     house=char_data['house'],
                     father=char_data.get('father'),
                     mother=char_data.get('mother'),
-                    spouse=char_data.get('spouse')
+                    spouse=char_data.get('spouse'),
+                    group=char_data.get('group')
                 )
                 self.add_character(new_character)
 
@@ -98,3 +99,12 @@ class Graph:
         houses = {char.house for char in self.nodes.values() if char.house is not None}
 
         return sorted(list(houses))
+
+    def get_characters_by_group(self, group_name: str):
+        group_clean = group_name.strip().lower()
+        matching_characters = [
+            char for char in self.nodes.values()
+            if char.group and group_clean in char.group.strip().lower()
+        ]
+
+        return matching_characters if matching_characters else None

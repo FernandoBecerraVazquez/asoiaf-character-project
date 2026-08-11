@@ -1,12 +1,14 @@
 
 class Character:
-    def __init__(self, character_id: str, name: str, house: str, father: str = None, mother: str = None, spouse: str = None):
+    def __init__(self, character_id: str, name: str, house: str, father: str = None, mother: str = None, spouse: str = None, group: str = None):
         self.id = character_id
         self.name = name
         self.house = house
         self.father = father
         self.mother = mother
         self.spouse = spouse
+        self.group = group
+
 
         self.relations = []
 

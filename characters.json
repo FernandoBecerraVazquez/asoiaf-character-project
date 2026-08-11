@@ -6,6 +6,7 @@
     "father": "rickard_stark",
     "mother": "lyarra_stark",
     "spouse": "catelyn_tully",
+    "group": null,
     "relations": [
         {"destine": "lyarra_stark", "type": "son_of"},
         {"destine": "rickard_stark", "type": "son_of"},
@@ -28,9 +29,12 @@
     "father": "hoster_tully",
     "mother": "minisa_whent",
     "spouse": "eddard_stark",
+    "group": null,
     "relations": [
         {"destine": "hoster_tully", "type": "daughter_of"},
         {"destine": "minisa_whent", "type": "daughter_of"},
+        {"destine": "lysa_tully", "type": "sister_of"},
+        {"destine": "edmure_tully", "type": "sister_of"},
         {"destine": "eddard_stark", "type": "spouse_of"},
         {"destine": "robb_stark", "type": "mother_of"},
         {"destine": "bran_stark", "type": "mother_of"},
@@ -46,6 +50,7 @@
     "father": "eddard_stark",
     "mother": "catelyn_tully",
     "spouse": "jeyne_westerling",
+    "group": null,
     "relations": [
         {"destine": "eddard_stark", "type": "son_of"},
         {"destine": "catelyn_tully", "type": "son_of"},
@@ -64,6 +69,7 @@
     "father": "eddard_stark",
     "mother": "catelyn_tully",
     "spouse": null,
+    "group": null,
     "relations": [
         {"destine": "eddard_stark", "type": "son_of"},
         {"destine": "catelyn_tully", "type": "son_of"},
@@ -81,6 +87,7 @@
     "father": "eddard_stark",
     "mother": "catelyn_tully",
     "spouse": null,
+    "group": null,
     "relations": [
         {"destine": "eddard_stark", "type": "son_of"},
         {"destine": "catelyn_tully", "type": "son_of"},
@@ -98,6 +105,7 @@
         "father": "eddard_stark",
         "mother": "catelyn_tully",
         "spouse": "tyrion_lannister",
+        "group": null,
         "relations": [
             {"destine": "eddard_stark", "type": "daughter_of"},
             {"destine": "catelyn_tully", "type": "daughter_of"},
@@ -115,6 +123,7 @@
         "father": "eddard_stark",
         "mother": "catelyn_tully",
         "spouse": null,
+        "group": "faceless_men",
         "relations": [
             {"destine": "eddard_stark", "type": "daughter_of"},
             {"destine": "catelyn_tully", "type": "daughter_of"},
@@ -122,7 +131,8 @@
             {"destine": "bran_stark", "type": "sister_of"},
             {"destine": "rickon_stark", "type": "sister_of"},
             {"destine": "sansa_stark", "type": "sister_of"},
-            {"destine": "jon_snow", "type": "sister_of"}
+            {"destine": "jon_snow", "type": "sister_of"},
+            {"destine":"faceless_men", "type":"member_of"}
         ]
     },
     {
@@ -132,6 +142,7 @@
         "father": "rhaegar_targaryen",
         "mother": "lyanna_stark",
         "spouse": null,
+        "group": "nights_watch",
         "relations": [
             {"destine": "rhaegar_targaryen", "type": "son_of"},
             {"destine": "lyanna_stark", "type": "son_of"},
@@ -139,7 +150,8 @@
             {"destine": "bran_stark", "type": "brother_of"},
             {"destine": "rickon_stark", "type": "brother_of"},
             {"destine": "sansa_stark", "type": "brother_of"},
-            {"destine": "arya_stark", "type": "brother_of"}
+            {"destine": "arya_stark", "type": "brother_of"},
+            {"destine":"nights_watch", "type": "lord_commander_of"}
         ]
     },
     {
@@ -149,6 +161,7 @@
         "father": "rickard_stark",
         "mother": "lyarra_stark",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "rickard_stark", "type": "son_of"},
             {"destine": "lyarra_stark", "type": "son_of"},
@@ -164,12 +177,14 @@
         "father": "rickard_stark",
         "mother": "lyarra_stark",
         "spouse": null,
+        "group": "nights_watch",
         "relations": [
             {"destine": "rickard_stark", "type": "son_of"},
             {"destine": "lyarra_stark", "type": "son_of"},
             {"destine": "eddard_stark", "type": "brother_of"},
             {"destine": "brandon_stark", "type": "brother_of"},
-            {"destine": "lyanna_stark", "type": "brother_of"}
+            {"destine": "lyanna_stark", "type": "brother_of"},
+            {"destine":"nights_watch", "type":"member_of"}
         ]
     },
     {
@@ -179,6 +194,7 @@
         "father": "rickard_stark",
         "mother": "lyarra_stark",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "rickard_stark", "type": "daughter_of"},
             {"destine": "lyarra_stark", "type": "daughter_of"},
@@ -195,6 +211,7 @@
         "father":"tytos_lannister",
         "mother":"jeyne_marbrand",
         "spouse":"joanna_lannister",
+        "group": null,
         "relations":[
             {"destine":"tytos_lannister","type":"son_of"},
             {"destine":"jeyne_marbrand","type":"son_of"},
@@ -212,6 +229,7 @@
         "father":"jason_lannister",
         "mother":"marya_lannister",
         "spouse":"tywin_lannister",
+        "group": null,
         "relations":[
             {"destine":"tywin_lannister","type":"spouse_of"},
             {"destine":"cersei_lannister","type":"mother_of"},
@@ -226,6 +244,7 @@
         "father":"tywin_lannister",
         "mother":"joanna_lannister",
         "spouse":"robert_baratheon",
+        "group": null,
         "relations":[
             {"destine":"tywin_lannister","type":"daughter_of"},
             {"destine":"joanna_lannister","type":"daughter_of"},
@@ -242,11 +261,13 @@
         "father":"tywin_lannister",
         "mother":"joanna_lannister",
         "spouse":null,
+        "group": "kingsguard",
         "relations":[
             {"destine":"tywin_lannister","type":"son_of"},
             {"destine":"joanna_lannister","type":"son_of"},
             {"destine":"cersei_lannister","type":"brother_of"},
-            {"destine":"tyrion_lannister","type":"brother_of"}
+            {"destine":"tyrion_lannister","type":"brother_of"},
+            {"destine":"kingsguard", "type":"lord_commander_of"}
         ]
     },
     {
@@ -256,6 +277,7 @@
         "father":"tywin_lannister",
         "mother":"joanna_lannister",
         "spouse":"sansa_stark",
+        "group": null,
         "relations":[
             {"destine":"tywin_lannister","type":"son_of"},
             {"destine":"joanna_lannister","type":"son_of"},
@@ -270,6 +292,7 @@
         "father": "jaime_lannister",
         "mother": "cersei_lannister",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "jaime_lannister", "type": "son_of"},
             {"destine": "cersei_lannister", "type": "son_of"},
@@ -284,6 +307,7 @@
         "father": "jaime_lannister",
         "mother": "cersei_lannister",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "jaime_lannister", "type": "daughter_of"},
             {"destine": "cersei_lannister", "type": "daughter_of"},
@@ -298,6 +322,7 @@
         "father": "jaime_lannister",
         "mother": "cersei_lannister",
         "spouse": "margaery_tyrell",
+        "group": null,
         "relations": [
             {"destine": "jaime_lannister", "type": "son_of"},
             {"destine": "cersei_lannister", "type": "son_of"},
@@ -312,6 +337,7 @@
         "father": "tytos_lannister",
         "mother": "jeyne_marbrand",
         "spouse": "dorna_swann",
+        "group": null,
         "relations": [
             {"destine": "tytos_lannister", "type": "son_of"},
             {"destine": "jeyne_marbrand", "type": "son_of"},
@@ -328,6 +354,7 @@
         "father": "kevan_lannister",
         "mother": "dorna_swann",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "kevan_lannister", "type": "son_of"},
             {"destine": "dorna_swann", "type": "son_of"}
@@ -340,6 +367,7 @@
         "father": "jaehaerys_targaryen",
         "mother": "shaera_targaryen",
         "spouse": "rhaella_targaryen",
+        "group": null,
         "relations": [
             {"destine": "jaehaerys_targaryen", "type": "son_of"},
             {"destine": "shaera_targaryen", "type": "son_of"},
@@ -356,6 +384,7 @@
         "father": "jaehaerys_targaryen",
         "mother": "shaera_targaryen",
         "spouse": "aerys_ii_targaryen",
+        "group": null,
         "relations": [
             {"destine": "jaehaerys_targaryen", "type": "daughter_of"},
             {"destine": "shaera_targaryen", "type": "daughter_of"},
@@ -372,6 +401,7 @@
         "father": "aerys_ii_targaryen",
         "mother": "rhaella_targaryen",
         "spouse": "elia_martell",
+        "group": null,
         "relations": [
             {"destine": "aerys_ii_targaryen", "type": "son_of"},
             {"destine": "rhaella_targaryen", "type": "son_of"},
@@ -388,6 +418,7 @@
         "father": "aerys_ii_targaryen",
         "mother": "rhaella_targaryen",
         "spouse": null,
+        "group": null,
         "relations": [
             {"destine": "aerys_ii_targaryen", "type": "son_of"},
             {"destine": "rhaella_targaryen", "type": "son_of"},
@@ -402,11 +433,16 @@
         "father": "aerys_ii_targaryen",
         "mother": "rhaella_targaryen",
         "spouse": null,
+        "group": "dothraki",
         "relations": [
             {"destine": "aerys_ii_targaryen", "type": "daughter_of"},
             {"destine": "rhaella_targaryen", "type": "daughter_of"},
             {"destine": "viserys_targaryen", "type": "sister_of"},
-            {"destine": "rhaegar_targaryen", "type": "sister_of"}
+            {"destine": "rhaegar_targaryen", "type": "sister_of"},
+            {"destine": "drogon", "type": "mother_of"},
+            {"destine": "rhaegal", "type": "mother_of"},
+            {"destine": "viserion", "type": "mother_of"},
+            {"destine":"dothraki", "type":"khaleesi_of"}
         ]   
     },
     {
@@ -416,6 +452,7 @@
         "father": "steffon_baratheon",
         "mother": "cassana_estermont",
         "spouse": "cersei_lannister",
+        "group": null,
         "relations": [
             {"destine": "steffon_baratheon", "type": "son_of"},
             {"destine": "cassana_estermont", "type": "son_of"},
@@ -435,6 +472,7 @@
         "father": "steffon_baratheon",
         "mother": "cassana_estermont",
         "spouse": "selyse_florent",
+        "group": null,
         "relations": [
             {"destine": "steffon_baratheon", "type": "son_of"},
             {"destine": "cassana_estermont", "type": "son_of"},
@@ -451,6 +489,7 @@
         "father": "steffon_baratheon",
         "mother": "cassana_estermont",
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"steffon_baratheon","type":"son_of"},
             {"destine":"cassana_estermont","type":"son_of"},
@@ -465,9 +504,13 @@
         "father": "lord_alliser_tarth",
         "mother": "lady_melessa_tarth",
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"lord_alliser_tarth","type":"daughter_of"},
-            {"destine":"lady_melessa_tarth","type":"daughter_of"}
+            {"destine":"lady_melessa_tarth","type":"daughter_of"},
+            {"destine":"jaime_lannister","type":"ally_of"},
+            {"destine":"renly_baratheon","type":"ally_of"},
+            {"destine":"catelyn_tully","type":"ally_of"}
         ]
     },
     {
@@ -477,8 +520,10 @@
         "father": null,
         "mother": null,
         "spouse": null,
+        "group": "red_priests",
         "relations":[
-    
+            {"destine": "stannis_baratheon", "type": "ally_of"},
+            {"destine":"red_priests", "type":"member_of"}
         ]
     },
     {
@@ -488,6 +533,7 @@
         "father": "luther_tyrell",
         "mother": "olenna_tyrell",
         "spouse": "alerie_hightower",
+        "group": null,
         "relations":[
             {"destine":"luther_tyrell","type":"son_of"},
             {"destine":"olenna_tyrell","type":"son_of"},
@@ -504,6 +550,7 @@
         "father": "mace_tyrell",
         "mother": "alerie_hightower",
         "spouse": "tommen_lannister",
+        "group": null,
         "relations":[
             {"destine":"mace_tyrell","type":"daughter_of"},
             {"destine":"alerie_hightower","type":"daughter_of"},
@@ -519,11 +566,13 @@
         "father": "mace_tyrell",
         "mother": "alerie_hightower",  
         "spouse": null,
+        "group": "kingsguard",
         "relations":[
             {"destine":"mace_tyrell","type":"son_of"},
             {"destine":"alerie_hightower","type":"son_of"},
             {"destine": "margaery_tyrell", "type": "brother_of"},
-            {"destine": "wylas_tyrell", "type": "brother_of"}
+            {"destine": "wylas_tyrell", "type": "brother_of"},
+            {"destine":"kingsguard", "type":"member_of"}
         ]
     },
     {
@@ -533,6 +582,7 @@
         "father": null,
         "mother": null,
         "spouse": "luther_tyrell",
+        "group": null,
         "relations":[
             {"destine":"luther_tyrell","type":"spouse_of"},
             {"destine":"mace_tyrell","type":"mother_of"},
@@ -548,6 +598,7 @@
         "father": "quellon_greyjoy",
         "mother": null,
         "spouse": "alannys_harlaw",
+        "group": null,
         "relations":[
             {"destine":"quellon_greyjoy","type":"son_of"},
             {"destine":"alannys_harlaw","type":"spouse_of"},
@@ -565,6 +616,7 @@
         "father": "quellon_greyjoy",
         "mother": null,
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"quellon_greyjoy","type":"son_of"},
             {"destine": "balon_greyjoy", "type": "brother_of"},
@@ -579,6 +631,7 @@
         "father": "quellon_greyjoy",
         "mother": null,
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"quellon_greyjoy","type":"son_of"},
             {"destine": "balon_greyjoy", "type": "brother_of"},
@@ -593,6 +646,7 @@
         "father": "quellon_greyjoy",
         "mother": null,
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"quellon_greyjoy","type":"son_of"},
             {"destine": "balon_greyjoy", "type": "brother_of"},
@@ -607,6 +661,7 @@
         "father": "balon_greyjoy",
         "mother": null,
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"balon_greyjoy","type":"son_of"},
             {"destine":"asha_greyjoy","type":"brother_of"}
@@ -619,9 +674,775 @@
         "father": "balon_greyjoy",
         "mother": null,
         "spouse": null,
+        "group": null,
         "relations":[
             {"destine":"balon_greyjoy","type":"daughter_of"},
             {"destine":"theon_greyjoy","type":"sister_of"}
+        ]
+    },
+    {
+        "id": "drogon",
+        "name": "Drogon",
+        "house": null,
+        "father": null,
+        "mother": "daenerys_targaryen",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"daenerys_targaryen","type":"dragon_of"}
+        ]
+    },
+    {
+        "id": "rhaegal",
+        "name": "Rhaegal",
+        "house": null,
+        "father": null,
+        "mother": "daenerys_targaryen",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"daenerys_targaryen","type":"dragon_of"}
+        ]
+    },
+    {
+        "id": "viserion",
+        "name": "Viserion",
+        "house": null,
+        "father": null,
+        "mother": "daenerys_targaryen",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"daenerys_targaryen","type":"dragon_of"}
+        ]
+    },
+    {
+        "id": "grey_wind",
+        "name": "Grey Wind",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"robb_stark","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "lady",
+        "name": "Lady",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"sansa_stark","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "summer",
+        "name": "Summer",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"bran_stark","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "shaggydog",
+        "name": "Shaggydog",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"rickon_stark","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "nymeria",
+        "name": "Nymeria",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"arya_stark","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "ghost",
+        "name": "Ghost",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"jon_snow","type":"direwolf_of"}
+        ]
+    },
+    {
+        "id": "doran_martell",
+        "name": "Doran Martell",
+        "house": "House Martell",
+        "father": null,
+        "mother": null,
+        "spouse": "mellario_of_norvos",
+        "group": null,
+        "relations":[
+            {"destine":"mors_martell", "type":"brother_of"},
+            {"destine":"olyvar_martell", "type":"brother_of"},
+            {"destine":"elia_martell", "type":"brother_of"},
+            {"destine":"oberyn_martell", "type":"brother_of"},
+            {"destine":"mellario_of_norvos","type":"spouse_of"},
+            {"destine":"trystane_martell","type":"father_of"},
+            {"destine":"arianne_martell","type":"father_of"},
+            {"destine":"quentyn_martell","type":"father_of"}
+        ]
+    },
+    {
+        "id": "arianne_martell",
+        "name": "Arianne Martell",
+        "house": "House Martell",
+        "father": "doran_martell",
+        "mother": "mellario_of_norvos",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"doran_martell","type":"daughter_of"},
+            {"destine":"mellario_of_norvos","type":"daughter_of"},
+            {"destine":"trystane_martell","type":"sister_of"},
+            {"destine":"quentyn_martell","type":"sister_of"}
+        ]
+    },
+    {
+        "id": "trystane_martell",
+        "name": "Trystane Martell",
+        "house": "House Martell",
+        "father": "doran_martell",
+        "mother": "mellario_of_norvos",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"doran_martell","type":"son_of"},
+            {"destine":"mellario_of_norvos","type":"son_of"},
+            {"destine":"arianne_martell","type":"brother_of"},
+            {"destine":"quentyn_martell","type":"brother_of"}
+        ]
+    },
+    {
+        "id": "quentyn_martell",
+        "name": "Quentyn Martell",
+        "house": "House Martell",
+        "father": "doran_martell",
+        "mother": "mellario_of_norvos",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"doran_martell","type":"son_of"},
+            {"destine":"mellario_of_norvos","type":"son_of"},
+            {"destine":"arianne_martell","type":"brother_of"},
+            {"destine":"trystane_martell","type":"brother_of"}
+        ]
+    },
+    {
+        "id": "oberyn_martell",
+        "name": "Oberyn Martell",
+        "house": "House Martell",
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"doran_martell", "type":"brother_of"},
+            {"destine":"mors_martell", "type":"brother_of"},
+            {"destine":"olyvar_martell", "type":"brother_of"},
+            {"destine":"elia_martell", "type":"brother_of"},
+            {"destine":"ellaria_sand", "type":"paramour_of"},
+            {"destine":"tyene_sand", "type":"father_of"},
+            {"destine":"obara_sand", "type":"father_of"},
+            {"destine":"nymeria_sand", "type":"father_of"},
+            {"destine":"sarella_sand", "type":"father_of"},
+            {"destine":"elia_sand", "type":"father_of"},
+            {"destine":"dorea_sand", "type":"father_of"},
+            {"destine":"obella_sand", "type":"father_of"},
+            {"destine":"loreza_sand", "type":"father_of"}
+        ]
+    },
+    {
+        "id": "ellaria_sand",
+        "name": "Ellaria Sand",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"oberyn_martell", "type":"paramour_of"},
+            {"destine":"elia_sand", "type":"mother_of"},
+            {"destine":"dorea_sand", "type":"mother_of"},
+            {"destine":"obella_sand", "type":"mother_of"},
+            {"destine":"loreza_sand", "type":"mother_of"}
+        ]
+    },
+    {
+        "id": "elia_martell",
+        "name": "Elia Martell",
+        "house": "House Martell",
+        "father": null,
+        "mother": null,
+        "spouse": "rhaegar_targaryen",
+        "group": null,
+        "relations":[
+            {"destine":"doran_martell", "type":"sister_of"},
+            {"destine":"mors_martell", "type":"sister_of"},
+            {"destine":"olyvar_martell", "type":"sister_of"},
+            {"destine":"oberyn_martell", "type":"sister_of"},
+            {"destine":"rhaegar_targaryen", "type":"spouse_of"},
+            {"destine":"aegon_targaryen", "type":"mother_of"},
+            {"destine":"rhaenys_targaryen", "type":"mother_of"}
+        ]
+    },
+    {
+        "id": "gregor_clegane",
+        "name": "Gregor Clegane",
+        "house": "House Clegane",
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "kingsguard",
+        "relations":[
+            {"destine":"sandor_clegane", "type":"brother_of"},
+            {"destine":"cersei_lannister", "type":"ally_of"},
+            {"destine":"joffrey_lannister", "type":"ally_of"},
+            {"destine":"kingsguard", "type":"member_of"}
+        ]
+    },
+    {
+        "id": "sandor_clegane",
+        "name": "Sandor Clegane",
+        "house": "House Clegane",
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "kingsguard",
+        "relations":[
+            {"destine":"gregor_clegane", "type":"brother_of"},
+            {"destine":"kingsguard", "type":"former_member_of"}
+        ]
+    },
+    {
+        "id": "petyr_baelish",
+        "name": "Petyr Baelish",
+        "house": "House Baelish",
+        "father": "lord_baelish",
+        "mother": "alayne",
+        "spouse": "lysa_tully",
+        "group": null,
+        "relations":[
+            {"destine":"lord_baelish", "type":"son_of"},
+            {"destine":"alayne", "type":"son_of"},
+            {"destine":"lysa_tully", "type":"spouse_of"}
+        ]
+    },
+    {
+        "id": "varys",
+        "name": "Varys",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"aerys_ii_targaryen", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "jon_arryn",
+        "name": "Jon Arryn",
+        "house": "House Arryn",
+        "father": "jasper_arryn",
+        "mother": null,
+        "spouse": "lysa_tully",
+        "group": null,
+        "relations":[
+            {"destine":"jasper_arryn", "type":"son_of"},
+            {"destine":"lysa_tully", "type":"spouse_of"},
+            {"destine":"robert_arryn", "type":"father_of"},
+            {"destine":"robert_baratheon", "type":"ally_of"},
+            {"destine":"eddard_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "lysa_tully",
+        "name": "Lysa Tully",
+        "house": "House Tully",
+        "father": "hoster_tully",
+        "mother": "minisa_whent", 
+        "spouse": "petyr_baelish",
+        "group": null,
+        "relations":[
+            {"destine":"hoster_tully", "type": "daughter_of"},
+            {"destine":"minisa_whent", "type": "daughter_of"},
+            {"destine":"catelyn_tully", "type": "sister_of"},
+            {"destine":"edmure_tully", "type":"sister_of"},
+            {"destine":"petyr_baelish", "type":"spouse_of"},
+            {"destine":"jon_arryn", "type":"spouse_of"},
+            {"destine":"robert_arryn", "type":"mother_of"}
+        ]
+    },
+    {
+        "id": "robert_arryn",
+        "name": "Robert Arryn",
+        "house": "House Arryn",
+        "father": "jon_arryn",
+        "mother": "lysa_tully",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"jon_arryn", "type":"son_of"},
+            {"destine":"lysa_tully", "type":"son_of"}
+        ]
+    },
+    {
+        "id": "brynden_tully",
+        "name": "Brynden Tully",
+        "house": "House Tully",
+        "father": "lord_tully",
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"lord_tully", "type":"son_of"},
+            {"destine":"hoster_tully", "type":"brother_of"},
+            {"destine":"catelyn_tully", "type":"uncle_of"},
+            {"destine":"lysa_tully", "type":"uncle_of"},
+            {"destine":"edmure_tully", "type":"uncle_of"},
+            {"destine":"robb_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "edmure_tully",
+        "name": "Edmure Tully",
+        "house": "House Tully",
+        "father": "hoster_tully",
+        "mother": "minisa_whent",
+        "spouse": "roslin_frey",
+        "group": null,
+        "relations":[
+            {"destine":"hoster_tully", "type":"son_of"},
+            {"destine":"minisa_whent", "type":"son_of"},
+            {"destine":"catelyn_tully", "type":"brother_of"},
+            {"destine":"lysa_tully", "type":"brother_of"},
+            {"destine":"roslin_frey", "type":"spouse_of"}
+        ]
+    },
+    {
+        "id": "howland_reed",
+        "name": "Howland Reed",
+        "house": "House Reed",
+        "father": null,
+        "mother": null,
+        "spouse": "jyana_reed",
+        "group": null,
+        "relations":[
+            {"destine":"jyana_reed", "type":"spouse_of"},
+            {"destine":"jojen_reed", "type":"father_of"},
+            {"destine":"meera_reed", "type":"father_of"},
+            {"destine":"eddard_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "jojen_reed",
+        "name": "Jojen Reed",
+        "house": "House Reed",
+        "father": "howland_reed",
+        "mother": "jyana_reed",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"howland_reed", "type":"son_of"},
+            {"destine":"jyana_reed", "type":"son_of"},
+            {"destine":"meera_reed", "type":"brother_of"},
+            {"destine":"bran_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "meera_reed",
+        "name": "Meera Reed",
+        "house": "House Reed",
+        "father": "howland_reed",
+        "mother": "jyana_reed",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"howland_reed", "type":"daughter_of"},
+            {"destine":"jyana_reed", "type":"daughter_of"},
+            {"destine":"jojen_reed", "type":"sister_of"},
+            {"destine":"bran_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "hodor",
+        "name": "Hodor",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"bran_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "bloodraven",
+        "name": "Brynden Rivers",
+        "house": "House Targaryen",
+        "father":"aegon_iv_targaryen",
+        "mother":"melissa_blackwood",
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"aegon_iv_targaryen", "type":"son_of"},
+            {"destine":"melissa_blackwood", "type":"son_of"},
+            {"destine":"mya_rivers", "type":"brother_of"},
+            {"destine":"gwenys_rivers", "type":"brother_of"},
+            {"destine":"bran_stark", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "jeor_mormont",
+        "name": "Jeor Mormont",
+        "house": "House Mormont",
+        "father": "lord_mormont",
+        "mother": null,
+        "spouse": null,
+        "group": "nights_watch",
+        "relations":[
+            {"destine":"lord_mormont", "type":"son_of"},
+            {"destine":"maege_mormont", "type":"brother_of"},
+            {"destine":"jorah_mormont", "type":"father_of"},
+            {"destine":"jon_snow", "type":"ally_of"},
+            {"destine":"nights_watch", "type":"former_lord_commander_of"}
+        ]
+    },
+    {
+        "id": "jorah_mormont",
+        "name": "Jorah Mormont",
+        "house": "House Mormont",
+        "father": "jeor_mormont",
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"jeor_mormont", "type":"son_of"},
+            {"destine":"daenerys_targaryen", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "walder_frey",
+        "name": "Walder Frey",
+        "house": "House Frey",
+        "father": null,
+        "mother": null,
+        "spouse": "perra_royce",
+        "group": null,
+        "relations":[
+            {"destine":"perra_royce", "type":"spouse_of"},
+            {"destine":"tywin_lannister", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "roose_bolton",
+        "name": "Roose Bolton",
+        "house": "House Bolton",
+        "father": null,
+        "mother": null,
+        "spouse": "fat_walda_frey",
+        "group": null,
+        "relations":[
+            {"destine":"fat_walda_frey", "type":"spouse_of"},
+            {"destine":"domeric_bolton", "type":"father_of"},
+            {"destine":"ramsay_snow", "type":"father_of"},
+            {"destine":"tywin_lannister", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "ramsay_snow",
+        "name": "Ramsay Snow",
+        "house": "House Bolton",
+        "father": "roose_bolton",
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"roose_bolton", "type":"son_of"}
+        ]
+    },
+    {
+        "id": "osha",
+        "name": "Osha",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "free_folk",
+        "relations":[
+            {"destine":"bran_stark", "type":"ally_of"},
+            {"destine":"rickon_stark", "type":"ally_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "barristan_selmy",
+        "name": "Barristan Selmy",
+        "house": "House Selmy",
+        "father": "lyonel_selmy",
+        "mother": null,
+        "spouse": null,
+        "group": "kingsguard",
+        "relations":[
+            {"destine":"lyonel_selmy", "type":"son_of"},
+            {"destine":"daenerys_targaryen", "type":"ally_of"},
+            {"destine":"kingsguard", "type":"former_lord_commander_of"}
+        ]
+    },
+    {
+        "id": "jaqen_hghar",
+        "name": "Jaquen H'ghar",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "faceless_men",
+        "relations":[
+            {"destine":"arya_stark", "type":"ally_of"},
+            {"destine":"faceless_men", "type":"member_of"}
+        ]
+    },
+    {
+        "id": "leaf",
+        "name": "Leaf",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "children_of_the_forest",
+        "relations":[
+            {"destine":"bloodraven", "type":"ally_of"},
+            {"destine":"children_of_the_forest", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "khal_drogo",
+        "name": "Khal Drogo",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "dothraki",
+        "relations":[
+            {"destine":"daenerys_targaryen", "type":"spouse_of"},
+            {"destine":"dothraki", "type":"khal_of"}
+        ]
+    },
+    {
+        "id": "mance_rayder",
+        "name": "Mance Rayder",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": "dalla",
+        "group": "free_folk",
+        "relations":[
+            {"destine":"dalla", "type":"spouse_of"},
+            {"destine":"aemon_steelsong", "type":"father_of"},
+            {"destine":"free_folk", "type":"leader_of"},
+            {"destine":"jon_snow", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "dalla",
+        "name": "Dalla",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": "mance_rayder",
+        "group": "free_folk",
+        "relations":[
+            {"destine":"val", "type":"sister_of"},
+            {"destine":"mance_rayder", "type":"spouse_of"},
+            {"destine":"aemon_steelsong", "type":"mother_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "val",
+        "name": "Dalla",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "free_folk",
+        "relations":[
+            {"destine":"dalla", "type":"sister_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "tormund",
+        "name": "Tormund",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "free_folk",
+        "relations":[
+            {"destine":"toregg", "type":"father_of"},
+            {"destine":"torwynd", "type":"father_of"},
+            {"destine":"dormund", "type":"father_of"},
+            {"destine":"dryn", "type":"father_of"},
+            {"destine":"munda", "type":"father_of"},
+            {"destine":"ryk", "type":"father_of"},
+            {"destine":"mance_rayder", "type":"ally_of"},
+            {"destine":"jon_snow", "type":"ally_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "samwell_tarly",
+        "name": "Samwell Tarly",
+        "house": "House Tarly",
+        "father": "randyll_tarly",
+        "mother": "melessa_florent",
+        "spouse": null,
+        "group": "nights_watch",
+        "relations":[
+            {"destine":"randyll_tarly", "type":"son_of"},
+            {"destine":"melessa_florent", "type":"son_of"},
+            {"destine": "jon_snow", "type":"ally_of"},
+            {"destine":"nights_watch", "type":"member_of"}
+        ]
+    },
+    {
+        "id": "gilly",
+        "name": "Gilly",
+        "house": null,
+        "father": "craster",
+        "mother": null,
+        "spouse": null,
+        "group": "free_folk",
+        "relations":[
+            {"destine":"craster", "type":"daughter_of"},
+            {"destine":"monster", "type":"mother_of"},
+            {"destine":"samwell_tarly", "type":"ally_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "craster",
+        "name": "Craster",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "free_folk",
+        "relations":[
+            {"destine":"gilly", "type":"father_of"},
+            {"destine":"monster", "type":"father_of"},
+            {"destine":"free_folk", "type":"part_of"}
+        ]
+    },
+    {
+        "id": "aemon_targaryen",
+        "name": "Aemon Targaryen",
+        "house": "House Targaryen",
+        "father": "maekar_i",
+        "mother": "dyanna_dayne",
+        "spouse": null,
+        "group": "nights_watch",
+        "relations":[
+            {"destine":"maekar_i", "type":"son_of"},
+            {"destine":"dyanna_dayne", "type":"son_of"},
+            {"destine":"aerion_targaryen", "type":"brother_of"},
+            {"destine":"daeron_targaryen", "type":"brother_of"},
+            {"destine":"daella_targaryen", "type":"brother_of"},
+            {"destine":"aegon_v_targaryen", "type":"brother_of"},
+            {"destine":"rhae_targaryen", "type":"brother_of"},
+            {"destine":"nights_watch", "type":"maester_of"}
+            
+        ]
+    },
+    {
+        "id": "jon_connington",
+        "name": "Jon Connington",
+        "house": "House Connington",
+        "father": "armond_connington",
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"armond_connington", "type":"son_of"},
+            {"destine":"young_griff", "type":"ally_of"},
+            {"destine":"rhaegar_targaryen", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "young_griff",
+        "name": "Aegon Targaryen VI",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": null,
+        "relations":[
+            {"destine":"jon_connington", "type":"ally_of"},
+            {"destine":"varys", "type":"ally_of"}
+        ]
+    },
+    {
+        "id": "moqorro",
+        "name": "Moqorro",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "red_priests",
+        "relations":[
+            {"destine":"red_priests", "type":"member_of"}
+        ]
+    },
+    {
+        "id": "thoros_of_myr",
+        "name": "Thoros of Myr",
+        "house": null,
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "red_priests",
+        "relations":[
+            {"destine": "beric_dondarrion", "type":"ally_of"},
+            {"destine":"red_priests", "type":"member_of"}
+        ]
+    },
+    {
+        "id": "beric_dondarrion",
+        "name": "Beric Dondarrion",
+        "house": "House Dondarrion",
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "group": "brotherhood_without_banners",
+        "relations":[
+            {"destine":"thoros_of_myr", "type":"ally_of"},
+            {"destine":"brotherhood_without_banners", "type":"leader_of"}
         ]
     }
 ]

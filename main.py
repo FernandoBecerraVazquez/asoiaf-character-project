@@ -11,7 +11,8 @@ def print_menu():
     print("2. Filter characters by house")
     print("3. List all houses")
     print("4. Find shortest path between two characters (BFS)")
-    print("5. Exit")
+    print("5. Filter characters by group")
+    print("6. Exit")
     print("=" * 50)
 
 def handle_search_by_name(graph:Graph):
@@ -86,6 +87,18 @@ def handle_shortest_path(graph:Graph):
             else:
                 print(f"Step {step_idx}: {name_from} --[{rel_type}]--> {name_to}")
 
+def handle_filter_by_group(graph:Graph):
+    group_query = input("\nEnter group name (e.g. kingsguard, nights_watch): ").strip()
+    results = graph.get_characters_by_group(group_query)
+
+    if not results:
+        print(f"No characters found for group '{group_query}'.")
+        return
+
+    print(f"\n--- Members of Group '{group_query}' ({len(results)}) ---")
+    for char in results:
+        print(f" - {char.name} (ID: {char.id})")
+
 
 def main():
     red = Graph()
@@ -110,6 +123,8 @@ def main():
         elif choice == '4':
             handle_shortest_path(red)
         elif choice == '5':
+            handle_filter_by_group(red)
+        elif choice == '6':
             print("\nValar Morghulis. Exiting application...")
             break
         else:
