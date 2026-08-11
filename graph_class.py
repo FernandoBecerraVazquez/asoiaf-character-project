@@ -108,3 +108,8 @@ class Graph:
         ]
 
         return matching_characters if matching_characters else None
+
+    def get_all_groups(self):
+        groups = {char.group for char in self.nodes.values() if char.group is not None}
+
+        return sorted(list(groups))

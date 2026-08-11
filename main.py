@@ -8,11 +8,12 @@ def print_menu():
     print("    A SONG OF ICE AND FIRE - GRAPH EXPLORER    ")
     print("=" * 50)
     print("1. Search character by name")
-    print("2. Filter characters by house")
-    print("3. List all houses")
-    print("4. Find shortest path between two characters (BFS)")
+    print("2. List all houses")
+    print("3. Filter characters by house")
+    print("4. List all groups")
     print("5. Filter characters by group")
-    print("6. Exit")
+    print("6. Find shortest path between two characters (BFS)")
+    print("7. Exit")
     print("=" * 50)
 
 def handle_search_by_name(graph:Graph):
@@ -99,6 +100,16 @@ def handle_filter_by_group(graph:Graph):
     for char in results:
         print(f" - {char.name} (ID: {char.id})")
 
+def handle_list_groups(graph:Graph):
+    groups = graph.get_all_groups()
+    if not groups:
+        print("No groups found in the graph.")
+        return
+
+    print(f"\n--- Total Groups Registered ({len(groups)}) ---")
+    for group in groups:
+        print(f" - {group}")
+
 
 def main():
     red = Graph()
@@ -112,23 +123,25 @@ def main():
 
     while True:
         print_menu()
-        choice = input("Select an option (1-5): ").strip()
+        choice = input("Select an option (1-7): ").strip()
 
         if choice == '1':
             handle_search_by_name(red)
         elif choice == '2':
-            handle_filter_by_house(red)
-        elif choice == '3':
             handle_list_houses(red)
+        elif choice == '3':
+            handle_filter_by_house(red)
         elif choice == '4':
-            handle_shortest_path(red)
+            handle_list_groups(red)
         elif choice == '5':
             handle_filter_by_group(red)
         elif choice == '6':
+            handle_shortest_path(red)
+        elif choice == '7':
             print("\nValar Morghulis. Exiting application...")
             break
         else:
-            print("Invalid option. Please select a number between 1 and 5.")
+            print("Invalid option. Please select a number between 1 and 7.")
 
 if __name__ == "__main__":
     main()
