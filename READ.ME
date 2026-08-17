@@ -1,0 +1,116 @@
+# A Song of Ice and Fire - Character Network Graph
+
+An interactive Python application that models the complex network of relationships, lineages, and alliances from George R.R. Martin's *A Song of Ice and Fire* series as a **directed and undirected Graph data structure**.
+
+---
+
+## Features
+
+- **Dynamic Graph Construction:** Builds nodes and edges dynamically by reading a structured JSON dataset (`characters.json`).
+- **Flexible Data Schema:** Supports customizable relationship types (`father_of`, `spouse_of`, `lord_commander_of`, etc.) and handles missing attributes (e.g., characters with `house: null`).
+- **Breadth-First Search (BFS) Traversal:** Finds the shortest path/chain of relationships connecting any two characters in the universe, navigating connections in both direct and inverse directions.
+- **Search & Filtering Capabilities:**
+  - Search characters by full or partial name.
+  - Filter members belonging to a specific Great House (e.g., House Stark, House Lannister).
+  - List all unique Houses loaded into the network.
+- **Interactive CLI Interface:** User-friendly command-line menu for quick exploration.
+
+---
+
+## Project Structure
+
+```text
+project-asoiaf/
+│
+├── characters.json    # JSON dataset containing character profiles & relations
+├── graph_class.py     # Core OOP classes (Character, Graph) and BFS logic
+└── main.py            # CLI menu interface and execution entry point
+
+## Data Structure and Model
+
+1.- Character Class
+
+Represents a single node in the graph
+-Attributes: id, name, house, father, mother, spouse, group, and relations (a list of directional relationships).
+
+-Methods: add_relation(destine, relation_type).
+
+2.- Graph Class
+
+Manages the network of characters and adjacency lists.
+
+-nodes: A dictionary mapping character IDs to Character objects.
+
+-adjacency: An undirected adjacency representation mapping each character ID to its connected neighbors, allowing bidirectional graph navigation.
+
+-find_shortest_path_undirected(start_id, target_id): An implementation of the Breadth-First Search (BFS) algorithm to compute the shortest degree of separation between two nodes.
+
+## How It Works (BFS Traversal)
+The BFS algorithm explores the graph layer by layer:
+
+-Starts at start_id and tracks visited nodes to prevent infinite loops/cycles.
+
+-Uses a FIFO queue (collections.deque) storing (current_node, path_traversed).
+
+-Navigates both direct (A --> B) and inverse (A <-- B) relationship edges.
+
+-Returns the shortest sequence of steps leading to target_id.
+
+## Getting Started
+
+Prerequisites
+-Python 3.10+ (No third-party libraries required; uses built-in modules json, sys, and collections).
+
+Running the Project
+
+1.- Clone or download the repository 
+
+git clone [https://github.com/your-username/project-asoiaf.git](https://github.com/your-username/project-asoiaf.git) 
+cd project-asoiaf
+
+2.- Run the main script
+python main.py
+
+## CLI Usage Example
+==================================================
+      A SONG OF ICE AND FIRE - GRAPH EXPLORER     
+==================================================
+1. Search character by name
+2. List all houses
+3. Filter characters by House
+4. List all groups
+5. Filter characters by group
+6. Find shortest path between two characters (BFS)
+7. Exit
+==================================================
+Select an option (1-7): 4
+
+--- Find Shortest Path (BFS) ---
+Enter START character ID: jon_snow
+Enter TARGET character ID: tyrion_lannister
+
+--- Shortest Path: Jon Snow ➔ Tyrion Lannister (2 steps) ---
+  Paso 1: Jon Snow <--[son_of]-- Eddard Stark
+  Paso 2: Eddard Stark --[ally_of]--> Tyrion Lannister
+
+## Adding New Characters or Relatinships
+
+You can freely expand characters.json without modifying any Python code.
+
+Example character entry in characters.json:
+{
+  "id": "robert_baratheon",
+  "name": "Robert Baratheon",
+  "house": "House Baratheon",
+  "father": "steffon_baratheon",
+  "mother": "cassana_estermont",
+  "spouse": "cersei_lannister",
+  "relations": [
+    { "destine": "cersei_lannister", "type": "spouse_of" },
+    { "destine": "joffrey_baratheon", "type": "father_of" },
+    { "destine": "eddard_stark", "type": "friend_of" }
+  ]
+}
+
+## License
+This project is open-source and available under the MIT License.
